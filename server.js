@@ -63,7 +63,7 @@ function verificarToken(req, res, next) {
 
   if (!token) {
     return res.status(401).json({
-      message: 'No hay token'
+      message: 'Acceso denegado desde middleware'
     });
   }
 

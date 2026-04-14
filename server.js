@@ -89,7 +89,7 @@ app.get('/privada', verificarToken, (req, res) => {
 app.post('/logout', (req, res) => {
   res.clearCookie('token');
   res.json({
-    message: 'Sesión cerrada'
+    message: 'Sesión cerrada correctamente'
   });
 });
 

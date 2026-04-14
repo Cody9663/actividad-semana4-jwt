@@ -52,7 +52,7 @@ app.post('/login', (req, res) => {
   });
 
   res.json({
-    message: 'Login correcto',
+    message: 'Login exitoso',
     token
   });
 });
@@ -63,7 +63,7 @@ function verificarToken(req, res, next) {
 
   if (!token) {
     return res.status(401).json({
-      message: 'No hay token'
+      message: 'Acceso denegado, no existe token'
     });
   }
 
@@ -89,7 +89,7 @@ app.get('/privada', verificarToken, (req, res) => {
 app.post('/logout', (req, res) => {
   res.clearCookie('token');
   res.json({
-    message: 'Sesión cerrada'
+    message: 'Sesión cerrada correctamente'
   });
 });
 

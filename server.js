@@ -52,7 +52,7 @@ app.post('/login', (req, res) => {
   });
 
   res.json({
-    message: 'Login correcto',
+    message: 'Login exitoso - rama login',
     token
   });
 });
